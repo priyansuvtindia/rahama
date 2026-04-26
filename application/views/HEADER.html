@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarala Mohavidyalaya</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      .header {
+        background-color: #f8f8f8;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-container {
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .logo img {
+        width: 60px;
+        height: auto;
+      }
+
+      .school-name {
+        color: #333;
+        font-size: 1.2rem;
+      }
+
+      .school-location {
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      nav {
+        margin-left: auto;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      .nav-links li {
+        position: relative;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #333;
+        padding: 10px;
+        display: block;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: white;
+        min-width: 200px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        padding: 12px 16px;
+      }
+
+      .sub-dropdown {
+        position: absolute;
+        left: 100%;
+        top: 0;
+        display: none;
+        background-color: white;
+        min-width: 200px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      .nav-links li:hover > .dropdown-content,
+      .dropdown-content li:hover > .sub-dropdown {
+        display: block;
+      }
+
+      .nav-links a:hover {
+        background-color: #f0f0f0;
+      }
+
+      .mobile-menu {
+        display: none;
+        font-size: 24px;
+        cursor: pointer;
+        margin-left: auto;
+      }
+
+      @media (max-width: 1024px) {
+        .mobile-menu {
+          display: block;
+        }
+
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background-color: white;
+          flex-direction: column;
+          padding: 20px;
+          gap: 10px;
+          box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .dropdown-content {
+          position: static;
+          box-shadow: none;
+          padding-left: 20px;
+        }
+
+        .sub-dropdown {
+          position: static;
+          box-shadow: none;
+          padding-left: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <img src="/api/placeholder/60/60" alt="School Logo" />
+          <div>
+            <div class="school-name">SARALA MOHAVIDYALAYA</div>
+            <div class="school-location">(Rahama)</div>
+          </div>
+        </div>
+
+        <div class="mobile-menu">☰</div>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li>
+              <a href="#">AboutUs</a>
+              <ul class="dropdown-content">
+                <li><a href="#">History</a></li>
+                <li><a href="#">Vision & Mission</a></li>
+                <li><a href="#">Infrastructure</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">Principal</a>
+              <ul class="dropdown-content">
+                <li><a href="#">Message</a></li>
+                <li><a href="#">Profile</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">Academics</a>
+              <ul class="dropdown-content">
+                <li>
+                  <a href="#">Courses</a>
+                  <ul class="sub-dropdown">
+                    <li><a href="#">Arts</a></li>
+                    <li><a href="#">Science</a></li>
+                    <li><a href="#">Commerce</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">Academic Calendar</a></li>
+                <li><a href="#">Results</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">OurStaff</a>
+              <ul class="dropdown-content">
+                <li><a href="#">Teaching Staff</a></li>
+                <li><a href="#">Non-Teaching Staff</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">Department</a>
+              <ul class="dropdown-content">
+                <li><a href="#">Arts</a></li>
+                <li><a href="#">Science</a></li>
+                <li><a href="#">Commerce</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Tender</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <script>
+      const mobileMenu = document.querySelector(".mobile-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      mobileMenu.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".header-container")) {
+          navLinks.classList.remove("active");
+        }
+      });
+
+      // Prevent clicks inside dropdown from closing the menu
+      navLinks.addEventListener("click", (e) => {
+        e.stopPropagation();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1155 @@
+<style>
+  /*banner*/
+  #bt_bb_section61307b36b8d26 {
+    background-image: url("http://localhost/rahama/demo/uploads/img/bg/botany.png");
+    background-color: rgb(255, 255, 255);
+    background-position: 50% 0px;
+    /* height: 560px; */
+    margin-top: -36px;
+  }
+  .bt_bb_section_bottom_section_coverage_image img {
+    width: 1513px;
+    /* margin-top: -70px; */
+    margin-top: 36px;
+  }
+  .bt_bb_section_bottom_section_coverage_image h1 {
+    color: white;
+    margin-top: -390px;
+    text-align: center;
+    font-size: 40px;
+  }
+
+  @media (max-width: 768.98px) {
+    .bt_bb_section_bottom_section_coverage_image img {
+      /* width: 500px; */
+      /* margin-top: 302px; */
+      display: none;
+    }
+    #bt_bb_section61307b36b8d26 {
+      /* background-image: url('assets/img/bg/breadcrumb_bg.jpg'); */
+      background-color: rgb(255, 255, 255);
+      background-position: 50% 0px;
+      height: 560px;
+      /* margin-top: 32px; */
+      background-repeat: no-repeat;
+    }
+    .bt_bb_section_bottom_section_coverage_image h1 {
+      color: white;
+      margin-top: 0px;
+      text-align: center;
+      font-size: 40px;
+      padding: 90px;
+    }
+  }
+  @media (max-width: 1200px) {
+    .bt_bb_section_bottom_section_coverage_image {
+      background-repeat: no-repeat;
+    }
+  }
+  /*body container*/
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  .anthropology-section {
+    background-color: #f5f5f5;
+    /* padding: 20px; */
+  }
+
+  .containerr {
+    max-width: 1200px;
+    margin: -80px auto;
+    /* background-color: white; */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+
+  .tab {
+    padding: 12px 24px;
+    background-color: #008cba;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 16px;
+  }
+
+  .tab:hover {
+    background-color: #006d93;
+  }
+
+  .tab.active {
+    background-color: #005676;
+  }
+
+  .content {
+    display: none;
+    animation: fadeIn 0.5s;
+  }
+
+  .content.active {
+    display: block;
+  }
+
+  h1 {
+    color: #1a237e;
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+
+  h2 {
+    color: #1a237e;
+    margin: 20px 0;
+    font-size: 20px;
+  }
+
+  p {
+    line-height: 1.6;
+    /* color: #333; */
+    margin-bottom: 15px;
+    font-size: 16px;
+    /* margin-left: 18px; */
+  }
+  /**/
+  .aims-section {
+    margin-bottom: 30px;
+  }
+  /**/
+  .programme-section {
+    margin-bottom: 30px;
+  }
+  /*table*/
+  .faculty-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+  }
+
+  .faculty-table th,
+  .faculty-table td {
+    border: 2px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    background-color: #ffffff;
+  }
+
+  .faculty-table th {
+    background-color: #708660;
+    color: white;
+    font-size: 14px;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .tabs {
+      flex-direction: column;
+    }
+
+    .tab {
+      width: 100%;
+      text-align: center;
+    }
+
+    .containerr {
+      padding: 15px;
+      margin-top: 0px;
+    }
+    /**/
+    .faculty-table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
+  /*semistar*/
+  .table-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow-x: auto;
+  }
+
+  .exam-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .exam-table th,
+  .exam-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+
+  .exam-table th {
+    background-color: #708660;
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+  }
+
+  /* .exam-table tr:nth-child(even) {
+       background-color: #f8f8f8;
+     } */
+
+  .exam-table tr:hover {
+    background-color: #f5f5f5;
+  }
+
+  .title {
+    /* text-align: center; */
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  .title sup {
+    font-size: 0.6em;
+    vertical-align: super;
+  }
+
+  @media screen and (max-width: 768px) {
+    .exam-table {
+      font-size: 14px;
+    }
+
+    .exam-table th,
+    .exam-table td {
+      padding: 8px 10px;
+    }
+
+    .full-marks-header {
+      min-width: 120px;
+    }
+  }
+
+  @media screen and (max-width: 480px) {
+    .exam-table {
+      font-size: 12px;
+    }
+
+    .exam-table th,
+    .exam-table td {
+      padding: 6px 8px;
+    }
+  }
+  /*propsect*/
+  .container6 {
+    max-width: 1199px;
+    margin: 30px -39px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .section {
+    margin-bottom: 30px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-left: 17px;
+  }
+
+  .section-content {
+    padding-left: 25px;
+  }
+
+  .list-item {
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+
+  .list-roman {
+    list-style-type: lower-roman;
+    margin: 0;
+    padding-left: 9px;
+  }
+
+  .signature-block {
+    /* margin-top: 40px; */
+    margin: 56px;
+  }
+
+  .signature-block p {
+    margin: 5px 0;
+  }
+
+  .name {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .designation {
+    margin-bottom: 10px;
+  }
+
+  .date {
+    color: #555;
+  }
+
+  @media screen and (max-width: 768px) {
+    .container6 {
+      padding: 15px;
+      margin: 15px;
+    }
+
+    .section-title {
+      font-size: 16px;
+    }
+
+    .section-content {
+      padding-left: 15px;
+    }
+  }
+</style>
+<!--banner-->
+
+<section id="bt_bb_section61307b36b8d26" data-parallax="0.85">
+  <div class="bt_bb_port">
+    <div class="bt_bb_cell">
+      <div class="bt_bb_cell_inner">
+        <div class="bt_bb_row_wrapper">
+          <div
+            class="bt_bb_row bt_bb_animation_fade_in bt_bb_animation_zoom_out animate animated"
+            data-structure="12"
+          >
+            <div
+              class="bt_bb_column col-xl-12 col-xs-12 col-sm-12 col-md-12 col-lg-12 bt_bb_vertical_align_bottom bt_bb_padding_40 bt_bb_align_center"
+              style="position: relative"
+              data-width="12"
+              data-bt-override-class='{"bt_bb_align_":{"current_class":"bt_bb_align_center","xl":"center","md":"center","sm":"center","xs":"center"}}'
+            >
+              <div class="bt_bb_column_content">
+                <div class="bt_bb_column_content_inner">
+                  <div
+                    class="bt_bb_floating_image bt_bb_floating_image_horizontal_position_right bt_bb_floating_image_vertical_position_middle bt_bb_floating_image_animation_delay_default bt_bb_floating_image_animation_duration_default bt_bb_floating_image_animation_style_ease_out"
+                    style="
+                      max-width: 75px;
+                      filter: blur(10px);
+                      margin-top: 2em;
+                      margin-right: -3em;
+                    "
+                    data-speed="1.2"
+                  >
+                    <div
+                      class="bt_bb_floating_image_image"
+                      data-speed="1.2"
+                      style="transform: translateY(33.282px)"
+                    >
+                      <div class="bt_bb_image">
+                        <!-- <span
+                                 ><img
+                                   src="../wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                                   data-full_image_src="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                                   alt="https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/img-floater-3.png"
+                               /></span> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- <div class="bt_bb_section_bottom_section_coverage_image">
+           <img
+             src="assets/img/blog/bgn-cover-bottom-3.png"
+             alt="bt_bb_section_bottom_section_coverage_image"
+           />
+           <h1 style="color: white;margin-top: -390px;text-align: center; font-size: 40px;">Botany</h1>
+
+         </div> -->
+  <div class="bt_bb_section_bottom_section_coverage_image">
+    <img
+      src="<?= base_url('uploads/')?>img/blog/bgn-cover-bottom-3.png"
+      alt="bt_bb_section_bottom_section_coverage_image"
+    />
+    <h1>Botany</h1>
+  </div>
+</section>
+<!-- </div> -->
+<!----body container-->
+<div class="anthropology-section">
+  <div class="containerr">
+    <div class="row">
+      <div class="tabs">
+        <button class="tab active" onclick="showContent('profile')">
+          Departmental Profile (Dept. of Botany)
+        </button>
+        <button class="tab" onclick="showContent('faculty')">Faculty</button>
+        <button class="tab" onclick="showContent('activity')">
+          Academic Performance
+        </button>
+        <button class="tab" onclick="showContent('course')">Course</button>
+        <button class="tab" onclick="showContent('pos')">Prospect</button>
+      </div>
+
+      <div id="profile" class="content active">
+        <h1><?= $row['title']?></h1>
+        <p style="text-align: justify"><?= $row['description']?></p>
+        <p style="text-align: justify"><?= $row['description1']?></p>
+
+        <!-- <div class="programme-section">
+             <h2>Teaching Methods</h2>
+             <ul>
+               <li>Class room lecture</li>
+               <li>Proctoral and extra classes</li>
+               <li>Students seminars and group discussion</li>
+               <li>Field work and project work</li>
+               <li>Educational Tour/Excursions</li>
+               <li>
+                 Special seminars with special lecturers by eminent academicians
+               </li>
+             </ul>
+           </div> -->
+      </div>
+
+      <div id="faculty" class="content">
+        <!-- <h1>Faculty</h1>
+           <p>Content for Faculty section will go here.</p> -->
+
+        <table class="faculty-table">
+          <!-- <h2>03.Faculty Profile</h2> -->
+          <thead>
+            <tr>
+              <th>Sl No</th>
+              <th>Name of the Faculties</th>
+              <th>Qualification</th>
+              <th>Designation</th>
+              <th>Date of Joining</th>
+              <th>Date of Relieve</th>
+              <th>Specialization</th>
+              <th>No of years of experience</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Binari Bhari Sahoo</td>
+              <td>M.SC.</td>
+              <td>Lecturer</td>
+              <td>10.01.1986</td>
+              <td>20.07.1998</td>
+              <td></td>
+              <td>12 years</td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Biraja Prasan Sarangi</td>
+              <td>M.SC. LLB</td>
+              <td>Lecturer</td>
+              <td>09.12.1992</td>
+              <td>30.06.2010</td>
+              <td>Plant Pathology</td>
+              <td>18 years</td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Dr. Sarmistha Sahu</td>
+              <td>M.SC., P.hd</td>
+              <td>Lecturer</td>
+              <td>11.12.1992</td>
+              <td>31.05.2018</td>
+              <td>Plant Physiology</td>
+              <td>26 years</td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Ranjan Kumar Das</td>
+              <td>M.SC.</td>
+              <td>Lecturer</td>
+              <td>01.02.02011</td>
+              <td>10.08.2013</td>
+              <td>Cytogenetic</td>
+              <td>23 years</td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Kumar Khuntia</td>
+              <td>M.SC.</td>
+              <td>Lecturer(SSB)</td>
+              <td>08.10.2016</td>
+              <td>Continuing</td>
+              <td>Biochemistry & Enzymology</td>
+              <td>27 years</td>
+            </tr>
+            <tr>
+              <td>06</td>
+              <td>Himansu Shekhar Routray</td>
+              <td>M.Sc., M.phil</td>
+              <td>Lecturer (SSB) & HOD</td>
+              <td>17.11.2016</td>
+              <td>Continuing</td>
+              <td>Microbiology</td>
+              <td>3 years</td>
+            </tr>
+            <tr>
+              <td>07</td>
+              <td>Gourishankar Mohapatra</td>
+              <td>B.SC</td>
+              <td>Demonstrator</td>
+              <td>17.12.1984</td>
+              <td>Continuing</td>
+              <td>Biochemistry</td>
+              <td>35 years</td>
+            </tr>
+            <tr>
+              <td>08</td>
+              <td>Rashmi Ranjan Das</td>
+              <td>B.SC</td>
+              <td>Demonstrator</td>
+              <td>17.12.1992</td>
+              <td>Continuing</td>
+              <td></td>
+              <td>27 years</td>
+            </tr>
+
+            <tr>
+              <td>09</td>
+              <td>Md. Qadiruz Zaman</td>
+              <td>B.SC</td>
+              <td>Demonstrator</td>
+              <td>15.12.1992</td>
+              <td>Continuing</td>
+              <td>Physiology & Biochemistry</td>
+              <td>27 years</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="activity" class="content">
+        <!-- <h1>Activity</h1>
+           <p>Content for Activity section will go here.</p> -->
+
+        <table class="faculty-table">
+          <!-- <h2>07. Academic Performance:</h2> -->
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Number of students appeared</th>
+              <th>Number of students passed</th>
+              <th>Number of students Passed with 1st Division</th>
+              <th>Number of students passed with distinction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2012</td>
+              <td>15 Dec</td>
+              <td>12</td>
+              <td>03 /</td>
+              <td>01</td>
+            </tr>
+            <tr>
+              <td>11. Aug. 2013</td>
+              <td>06 /</td>
+              <td>05 /</td>
+              <td>01</td>
+              <td>Nile</td>
+            </tr>
+            <tr>
+              <td>10. Nov. 2014</td>
+              <td>11</td>
+              <td>06 /</td>
+              <td>03 /</td>
+              <td>01</td>
+            </tr>
+            <tr>
+              <td>11. Nov. 2015</td>
+              <td>14</td>
+              <td>12</td>
+              <td>08 /</td>
+              <td>Nile</td>
+            </tr>
+            <tr>
+              <td>17. Nov. 2016</td>
+              <td>11</td>
+              <td>03 /</td>
+              <td>03 /</td>
+              <td>01</td>
+            </tr>
+            <tr>
+              <td>2017</td>
+              <td>16</td>
+              <td>11</td>
+              <td>11</td>
+              <td>07 /</td>
+            </tr>
+            <tr>
+              <td>2018</td>
+              <td>16</td>
+              <td>15 Dec</td>
+              <td>15 Dec</td>
+              <td>06 /</td>
+            </tr>
+            <tr>
+              <td>2019</td>
+              <td>19 Dec</td>
+              <td>16</td>
+              <td>01</td>
+              <td>01</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="course" class="content">
+        <div class="table-container">
+          <h2 class="title">1<sup>st</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-I</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-II</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>GE-A1</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>AECC</td>
+                <td>80</td>
+                <td>20 May</td>
+                <td>-</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td></td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>260</td>
+                <td>65</td>
+                <td>75</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-container">
+          <h2 class="title">2<sup>nd</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-III</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-IV</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>GE-B1</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>AECC-MIL,Comm</td>
+                <td>80</td>
+                <td>20 May</td>
+                <td>-</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td></td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>260</td>
+                <td>65</td>
+                <td>75</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-container">
+          <h2 class="title">3<sup>rd</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-V</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-VI</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-VII</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>GEA2</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>SECC-1 Eng, Comm</td>
+                <td>80</td>
+                <td>20 May</td>
+                <td>-</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td></td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>260</td>
+                <td>65</td>
+                <td>75</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-container">
+          <h2 class="title">4<sup>th</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-VIII</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-IX</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-X</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>GE B2</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>SECC-2 MOM</td>
+                <td>80</td>
+                <td>20 May</td>
+                <td>-</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td></td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>320</td>
+                <td>65</td>
+                <td>100 ALIGN!</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-container">
+          <h2 class="title">5<sup>th</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-XI</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-XII</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+
+              <tr>
+                <td>DSE-I</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>DSE-II</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>240</td>
+                <td>60</td>
+                <td>100 ALIGN!</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-container">
+          <h2 class="title">6<sup>th</sup> Semester Examination</h2>
+          <table class="exam-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Paper</th>
+                <th colspan="3">Full Marks</th>
+                <th colspan="3">Pass Marks (%)</th>
+              </tr>
+              <tr>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+                <th>End Semester Exam</th>
+                <th>Mid Semester</th>
+                <th>Practical</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core-XIII</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+              <tr>
+                <td>Core-XIV</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+
+              <tr>
+                <td>DSE-III</td>
+                <td>60</td>
+                <td>15 Dec</td>
+                <td>25</td>
+                <td>30%</td>
+                <td>Appearance</td>
+                <td>40%</td>
+              </tr>
+
+              <tr>
+                <td>DSE-1V</td>
+                <td>100 ALIGN!</td>
+                <td>-</td>
+                <td>-</td>
+                <td>40%</td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr style="font-weight: 700">
+                <td>Total</td>
+                <td>280</td>
+                <td>45</td>
+                <td>75</td>
+                <td colspan="3">40% marks in aggregate in each paper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="pos" class="content">
+        <div class="container6">
+          <div class="section">
+            <!-- <p class="section-title">10. Prospect:</p> -->
+            <div class="section-content">
+              <ol class="list-roman">
+                <li class="list-item">
+                  Many students pursue higher studies and complete their
+                  Post-Graduation in Botany, Environmental Science and a few of
+                  them got a Doctoral Degree.
+                </li>
+                <li class="list-item">
+                  Some other students have completed B. Ed & CT training courses
+                  and employed in various government and non-government schools.
+                </li>
+                <li class="list-item">
+                  A lot of students from our department are presently serving in
+                  various govt. and private sectors, such as banking, railways,
+                  postal, health care, police, defense, management, mass media
+                  and financial sectors.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="section">
+            <p class="section-title">Future Plan</p>
+            <div class="section-content">
+              <ol class="list-roman">
+                <li class="list-item">
+                  Conduct more departmental seminars, interdepartmental talks,
+                  group discussions, etc.
+                </li>
+                <li class="list-item">
+                  To maintain good synergy between teachers & students
+                </li>
+                <li class="list-item">
+                  Make students aware of the prospect of Botany opting as Honors
+                  Courses.
+                </li>
+                <li class="list-item">
+                  Most of the students of this college come from a heterogeneous
+                  socio-economic background, so they should properly be guided
+                  to go for B. Ed & other training to get them-selves an early
+                  employment.
+                </li>
+                <li class="list-item">
+                  A guidance and counseling cell is formed for all round
+                  development of the personality of individual students.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <p class="section-title">Equipment of the Department</p>
+          <p style="text-align: justify; margin-left: 18px">
+            Binocular Microscope-01, Projection Microscope-01, Senior Projecting
+            Microscope-01, Compound Microscope-18, Simple Dissecting
+            Microscope-10, Slide Projector, Stage Micrometer, Microtomy Rotary,
+            Oven-01, Physical Balance- 05, Centrifuge Machine, Rain Gauge,
+            Anemometer, PH Meter, Hot Plate Rectangular, Herbarium Press, Glass
+            Wares, Permanent Slides
+          </p>
+
+          <p class="section-title">Botanical Garden</p>
+          <p style="text-align: justify; margin-left: 18px">
+            A beautiful botanical garden in the vicinity of the Botany
+            Department is maintained by staff and students of the Department.
+          </p>
+
+          <p class="section-title">Cultural Activities</p>
+          <ul style="margin: 0 30px; text-align: justify">
+            <li>Welcome to new students by old student</li>
+            <li>Welcome to teachers</li>
+            <li>Teacher's Day</li>
+            <li>The Ganesh Puja</li>
+            <li>The Saraswati Puja</li>
+            <li>Study tours to different places</li>
+            <li>Farewell to the Outgoing Students</li>
+          </ul>
+
+          <div class="signature-block">
+            <p>Presented By:</p>
+            <p class="name">Sanjaya Kumar Khuntia</p>
+            <p class="designation">Head of the Department</p>
+            <p class="date">1st Nov'2019</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function showContent(contentId) {
+    // Hide all content sections
+    document.querySelectorAll(".content").forEach((content) => {
+      content.classList.remove("active");
+    });
+
+    // Remove active class from all tabs
+    document.querySelectorAll(".tab").forEach((tab) => {
+      tab.classList.remove("active");
+    });
+
+    // Show selected content and activate corresponding tab
+    document.getElementById(contentId).classList.add("active");
+    document
+      .querySelector(`[onclick="showContent('${contentId}')"]`)
+      .classList.add("active");
+  }
+</script>
